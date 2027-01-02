@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:29:42.521Z",
+  "updatedAt": "2027-01-02T19:21:04.346Z",
   "provider": "ftmo",
   "login": 531303305,
   "status": "ended",
@@ -14,7 +14,7 @@
   "maxLossLimit": null,
   "maxDailyLossLimit": -300,
   "minTradingDays": null,
-  "t": "2027-01-02T13:29:42.521Z",
+  "t": "2027-01-02T19:21:04.346Z",
   "equity": 8078.92,
   "balance": 8078.92,
   "todayPnl": -1509.38,
